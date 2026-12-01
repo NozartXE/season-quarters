@@ -122,7 +122,8 @@ function drawPlant(ctx, x, y, cropId, stage, withered) {
     return;
   }
   if (stage === 0) {
-    ctx.fillStyle = '#3a2a18';
+    // Seed dots: light on Winter's dark soil, dark everywhere else.
+    ctx.fillStyle = cropId === 'frostberry' ? '#d8e4ef' : '#3a2a18';
     for (const dx of [-12, 0, 12]) {
       ctx.beginPath(); ctx.arc(x + dx, y - 2, 3.5, 0, Math.PI * 2); ctx.fill();
     }

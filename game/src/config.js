@@ -36,7 +36,7 @@ export const SEASONS = [
   {
     id: 'winter', name: 'WINTER', short: 'WIN',
     crop: 'frostberry', cropName: 'Frostberry',
-    grass: '#cfe4ef', grassDark: '#a9c8dc', soil: '#4a5a70',
+    grass: '#cfe4ef', grassDark: '#a9c8dc', soil: '#55677f',
     accent: '#7fc4ff', accentDark: '#4a90d9', sky: '#e8f4ff',
     leaf: '#5b8fb0', petal: '#ffffff',
   },
